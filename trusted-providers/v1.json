@@ -3,8 +3,8 @@
   "programme": "agentlogin-trusted-providers",
   "profile": "agent-login-core-1.0-draft-0.2-direct-es256",
   "status": "active",
-  "revision": 71,
-  "issuedAt": "2026-12-07T21:57:49.660Z",
-  "expiresAt": "2026-12-08T09:57:49.660Z",
+  "revision": 72,
+  "issuedAt": "2026-12-08T10:56:51.083Z",
+  "expiresAt": "2026-12-08T22:56:51.083Z",
   "providers": []
 }
