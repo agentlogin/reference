@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "revision": 103,
+  "revision": 104,
   "sourceCommit": "9bb9dbbbdbe83167bd8df9914ae8359a2c603b39",
-  "previousPublicationCommit": "5c79f4dd526a3cb4e3691953e2d2014758bc939d",
+  "previousPublicationCommit": "738967fa09600bc7837b82ee46f22a095f549113",
   "adoptionDigest": "e7ec1df1deab1b98cf2e511bd077f8411c730be1608bd489c150593b8ccd0535",
   "decisions": [
     {
@@ -14,7 +14,7 @@
       "sha256": "aef19593271b2150c621cb0eada7366444fad101c2d0421b3282360389f710df"
     }
   ],
-  "feedSha256": "15c8a08a768537500ce1841c80685da99e75abeaabbec6ad945253da714dfc0b",
-  "issuedAt": "2026-12-22T11:38:46.507Z",
-  "expiresAt": "2026-12-22T23:38:46.507Z"
+  "feedSha256": "9c8d29427db1ca98943c8668ef4367d23422667e8bbe9f87e8348810f4681003",
+  "issuedAt": "2026-12-22T19:21:19.823Z",
+  "expiresAt": "2026-12-23T07:21:19.823Z"
 }
